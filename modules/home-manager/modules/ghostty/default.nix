@@ -6,6 +6,8 @@
 
     settings = {
       # Fonts
+      # font-family = "IoskeleyMono Nerd Font Mono";
+
       font-size = 14;
 
       font-thicken = true;
@@ -26,9 +28,9 @@
       keybind = [
         "super+shift+r=reload_config"
         ## Tabs
-        "ctrl+space>c=new_tab"
-        "ctrl+space>n=next_tab"
-        "ctrl+space>p=previous_tab"
+        "ctrl+;>c=new_tab"
+        "ctrl+;>n=next_tab"
+        "ctrl+;>p=previous_tab"
 
         "super+shift+comma=move_tab:-1"
         "super+shift+period=move_tab:1"
@@ -39,7 +41,7 @@
         "ctrl+j=goto_split:bottom"
         "ctrl+k=goto_split:top"
         "ctrl+l=goto_split:right"
-        "ctrl+space>enter=new_split:auto"
+        "ctrl+;>enter=new_split:auto"
 
         ## Clipboard
         "ctrl+shift+c=copy_to_clipboard"

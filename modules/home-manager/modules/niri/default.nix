@@ -122,6 +122,12 @@
           ];
           draw-border-with-background = false;
         }
+        {
+          matches = [
+            { app-id = "ghostty"; }
+            { title = "lazygit"; }
+          ];
+        }
       ];
 
       layout = {
