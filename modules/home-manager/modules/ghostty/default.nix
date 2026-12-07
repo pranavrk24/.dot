@@ -16,9 +16,9 @@
 
       mouse-hide-while-typing = true;
 
-      theme = "Catppuccin Mocha";
+      theme = "TokyoNight";
 
-      background-opacity = 0.90;
+      # background-opacity = 0.90;
 
       window-theme = "ghostty";
       window-save-state = "always";
@@ -27,10 +27,13 @@
       # Keybinds
       keybind = [
         "super+shift+r=reload_config"
+        "ctrl+semicolon>escape=ignore"
+
         ## Tabs
-        "ctrl+;>c=new_tab"
-        "ctrl+;>n=next_tab"
-        "ctrl+;>p=previous_tab"
+        "ctrl+semicolon>c=new_tab"
+        "ctrl+semicolon>n=next_tab"
+        "ctrl+semicolon>p=previous_tab"
+        "ctrl+semicolon>comma=prompt_tab_title"
 
         "super+shift+comma=move_tab:-1"
         "super+shift+period=move_tab:1"
@@ -41,7 +44,23 @@
         "ctrl+j=goto_split:bottom"
         "ctrl+k=goto_split:top"
         "ctrl+l=goto_split:right"
-        "ctrl+;>enter=new_split:auto"
+        "ctrl+semicolon>enter=new_split:auto"
+
+        "ctrl+semicolon>shift+h=resize_split:left,40"
+        "chain=activate_key_table:resize"
+        "ctrl+semicolon>shift+l=resize_split:right,40"
+        "chain=activate_key_table:resize"
+        "ctrl+semicolon>shift+j=resize_split:down,40"
+        "chain=activate_key_table:resize"
+        "ctrl+semicolon>shift+k=resize_split:up,40"
+        "chain=activate_key_table:resize"
+
+        "resize/h=resize_split:left,40"
+        "resize/l=resize_split:right,40"
+        "resize/j=resize_split:down,40"
+        "resize/k=resize_split:up,40"
+        "resize/escape=deactivate_key_table"
+        "resize/enter=deactivate_key_table"
 
         ## Clipboard
         "ctrl+shift+c=copy_to_clipboard"

@@ -86,6 +86,7 @@
     # applications
     alacritty
     gimp
+    krita
     vesktop
     obsidian
     obs-studio
