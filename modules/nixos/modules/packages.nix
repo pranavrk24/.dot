@@ -24,6 +24,7 @@
     vscode
     nodejs
     pnpm
+    nix-search-tv
     networkmanager
     pcmanfm
     pavucontrol

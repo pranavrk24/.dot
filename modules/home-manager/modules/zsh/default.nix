@@ -55,6 +55,8 @@
 
       # vim for neovim
       vim = "nvim";
+
+      ns = "nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --scheme history";
     };
 
     # plugins = {};
